@@ -1,0 +1,60 @@
+[
+  {
+    "id": "ipanema",
+    "name": "Ipanema",
+    "aliases": ["Praia de Ipanema", "Arpoador"],
+    "center": { "lat": -22.9866, "lng": -43.2045 },
+    "nearby": ["leblon", "copacabana"],
+    "platformPages": [
+      { "platform": "banlek", "url": "https://banlek.com/local/praia-de-ipanema--rj" }
+    ]
+  },
+  {
+    "id": "leblon",
+    "name": "Leblon",
+    "aliases": ["Praia do Leblon"],
+    "center": { "lat": -22.9873, "lng": -43.2230 },
+    "nearby": ["ipanema"],
+    "platformPages": []
+  },
+  {
+    "id": "copacabana",
+    "name": "Copacabana",
+    "aliases": ["Praia de Copacabana", "Copa"],
+    "center": { "lat": -22.9714, "lng": -43.1823 },
+    "nearby": ["leme", "ipanema"],
+    "platformPages": []
+  },
+  {
+    "id": "leme",
+    "name": "Leme",
+    "aliases": ["Praia do Leme"],
+    "center": { "lat": -22.9630, "lng": -43.1700 },
+    "nearby": ["copacabana"],
+    "platformPages": []
+  },
+  {
+    "id": "lagoa",
+    "name": "Lagoa Rodrigo de Freitas",
+    "aliases": ["Lagoa", "Lagoa loop"],
+    "center": { "lat": -22.9734, "lng": -43.2128 },
+    "nearby": [],
+    "platformPages": []
+  },
+  {
+    "id": "aterro",
+    "name": "Aterro do Flamengo",
+    "aliases": ["Aterro", "Parque do Flamengo"],
+    "center": { "lat": -22.9320, "lng": -43.1720 },
+    "nearby": [],
+    "platformPages": []
+  },
+  {
+    "id": "barra",
+    "name": "Barra da Tijuca",
+    "aliases": ["Barra", "Praia da Barra"],
+    "center": { "lat": -23.0110, "lng": -43.3400 },
+    "nearby": [],
+    "platformPages": []
+  }
+]

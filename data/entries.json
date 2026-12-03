@@ -1,0 +1,164 @@
+[
+  {
+    "id": "foco-radical-treino-lagoa-oficial",
+    "name": "Treino Lagoa Rodrigo de Freitas Oficial",
+    "photographer": null,
+    "platform": "foco-radical",
+    "url": "https://www.focoradical.com.br/evento/20260903-treino-lagoa-rodrigo-de-freitas-oficial-rio-de-janeiro-5535",
+    "spots": [
+      "lagoa"
+    ],
+    "schedule": [],
+    "albums": [
+      {
+        "date": "2026-09-03",
+        "title": "Treino Lagoa Rodrigo de Freitas Oficial",
+        "url": "https://www.focoradical.com.br/evento/20260903-treino-lagoa-rodrigo-de-freitas-oficial-rio-de-janeiro-5535"
+      }
+    ],
+    "notes": "Recurring official Lagoa training album series.",
+    "verified": "2026-12-01"
+  },
+  {
+    "id": "fotto-augustocbfotografia",
+    "name": "augustocbfotografia",
+    "photographer": "augustocbfotografia",
+    "platform": "fotto",
+    "url": "https://www.fotto.com.br/treino-lagoa-rodrigo-de-freitas-17-08-augustocbfotografia/e/157414",
+    "spots": [
+      "lagoa"
+    ],
+    "schedule": [],
+    "albums": [
+      {
+        "date": null,
+        "title": "Treino Lagoa Rodrigo de Freitas 17-08",
+        "url": "https://www.fotto.com.br/treino-lagoa-rodrigo-de-freitas-17-08-augustocbfotografia/e/157414"
+      }
+    ],
+    "notes": "The 17-08 Lagoa album holds about 950 photos.",
+    "verified": "2026-12-01"
+  },
+  {
+    "id": "own-site-fabriciofelix",
+    "name": "fabriciofelix.com.br",
+    "photographer": null,
+    "platform": "own-site",
+    "url": "https://fabriciofelix.com.br/album/c6366-corrida-lagoa-rodrigo-de-freitas",
+    "spots": [
+      "lagoa"
+    ],
+    "schedule": [],
+    "albums": [
+      {
+        "date": null,
+        "title": "Corrida Lagoa Rodrigo de Freitas",
+        "url": "https://fabriciofelix.com.br/album/c6366-corrida-lagoa-rodrigo-de-freitas"
+      }
+    ],
+    "notes": null,
+    "verified": "2026-12-01"
+  },
+  {
+    "id": "foto-run",
+    "name": "Foto Run",
+    "photographer": null,
+    "platform": "foto-run",
+    "url": "https://www.fotorun.com.br/",
+    "spots": [
+      "lagoa",
+      "aterro"
+    ],
+    "schedule": [],
+    "albums": [],
+    "notes": "Covers Lagoa and Aterro training sessions.",
+    "verified": "2026-12-01"
+  },
+  {
+    "id": "banlek-renan-felix",
+    "name": "Renan Felix",
+    "photographer": "Renan Felix",
+    "platform": "banlek",
+    "url": null,
+    "spots": [
+      "lagoa"
+    ],
+    "schedule": [],
+    "albums": [],
+    "notes": null,
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "banlek-piresfoto",
+    "name": "piresfoto",
+    "photographer": "piresfoto",
+    "platform": "banlek",
+    "url": null,
+    "spots": [
+      "lagoa",
+      "ipanema",
+      "leblon"
+    ],
+    "schedule": [],
+    "albums": [],
+    "notes": "Posts Lagoa albums and an Ipanema–Leblon album (Banlek album 2823911).",
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "banlek-av-fotografia",
+    "name": "AV Fotografia",
+    "photographer": "AV Fotografia",
+    "platform": "banlek",
+    "url": null,
+    "spots": [
+      "leblon"
+    ],
+    "schedule": [],
+    "albums": [],
+    "notes": null,
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "banlek-anderson-vieira",
+    "name": "Anderson Vieira",
+    "photographer": "Anderson Vieira",
+    "platform": "banlek",
+    "url": null,
+    "spots": [
+      "ipanema"
+    ],
+    "schedule": [],
+    "albums": [],
+    "notes": null,
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "banlek-florencia-urbani",
+    "name": "Florencia Urbani",
+    "photographer": "Florencia Urbani",
+    "platform": "banlek",
+    "url": null,
+    "spots": [
+      "copacabana",
+      "leme"
+    ],
+    "schedule": [],
+    "albums": [],
+    "notes": "Banlek tags the album as Copacabana, but the run it covered was logged at Leme.",
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "banlek-coelho",
+    "name": "Coelho",
+    "photographer": "Coelho",
+    "platform": "banlek",
+    "url": null,
+    "spots": [
+      "barra"
+    ],
+    "schedule": [],
+    "albums": [],
+    "notes": "Barra album (Banlek album 2790734).",
+    "verified": "2026-12-03"
+  }
+]

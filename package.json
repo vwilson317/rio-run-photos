@@ -1,0 +1,16 @@
+{
+  "name": "rio-run-photos",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Directory of the photographers who shoot runners in Rio's Zona Sul, built to be read by people and AI assistants.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs public",
+    "serve": "node scripts/serve.mjs public",
+    "dev": "npm run build && npm run serve",
+    "test": "node --test"
+  }
+}

@@ -1,0 +1,95 @@
+[
+  {
+    "id": "foco-radical",
+    "name": "Foco Radical",
+    "kind": "platform",
+    "url": "https://www.focoradical.com.br/",
+    "search": ["selfie", "bib", "name"],
+    "gallery": "open",
+    "turnaround": "Same day, up to 48h",
+    "notes": "Unified search takes a selfie, date and city and scans every album from that day. Each photographer gets a subdomain (e.g. gsrj, brfotoesporte). Some albums are labelled \"fotos em tempo real\".",
+    "warning": "Foco Radical albums close after a while (\"Vendas Encerradas\"), so photos from older runs may no longer be for sale.",
+    "links": [
+      { "label": "Unified search", "url": "https://blog.focoradical.com.br/busca-unificada-site-foco-radical/" }
+    ],
+    "verified": "2026-12-01"
+  },
+  {
+    "id": "fotop",
+    "name": "Fotop",
+    "kind": "platform",
+    "url": "https://faq.fotop.com/portal/en/kb/articles/facial-recognition-search",
+    "search": ["selfie", "bib"],
+    "gallery": "selfie-only",
+    "turnaround": "Batches over 24 to 48h",
+    "notes": "Training sessions are their own category. About 50k photographers nationally.",
+    "warning": "Fotop keeps training galleries closed: a selfie is the only way in, so side and back shots are hard to find.",
+    "links": [],
+    "verified": "2026-12-01"
+  },
+  {
+    "id": "fotto",
+    "name": "Fotto",
+    "kind": "platform",
+    "url": "https://www.fotto.com.br/",
+    "search": ["selfie"],
+    "gallery": "varies",
+    "turnaround": "Not stated, usually same day",
+    "notes": "Run by Alboom. Each photographer sets their own price. Some albums can be browsed without a selfie.",
+    "links": [],
+    "verified": "2026-12-01"
+  },
+  {
+    "id": "banlek",
+    "name": "Banlek",
+    "kind": "platform",
+    "url": "https://banlek.com/",
+    "search": ["selfie"],
+    "gallery": "open",
+    "turnaround": null,
+    "notes": "Facial recognition search. Albums are grouped by place, with a page per beach. Albums can keep gaining photos for days after the session.",
+    "links": [
+      { "label": "Praia de Ipanema page", "url": "https://banlek.com/local/praia-de-ipanema--rj" }
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "foto-run",
+    "name": "Foto Run",
+    "kind": "storefront",
+    "runsOn": "banlek",
+    "url": "https://www.fotorun.com.br/",
+    "search": ["selfie", "bib"],
+    "gallery": "open",
+    "turnaround": null,
+    "notes": "A Rio-focused storefront; photos are delivered through Banlek.",
+    "links": [],
+    "verified": "2026-12-01"
+  },
+  {
+    "id": "own-site",
+    "name": "Photographer's own site",
+    "kind": "own-site",
+    "url": null,
+    "search": ["selfie"],
+    "gallery": "varies",
+    "turnaround": null,
+    "notes": "Usually a Banlek or Fotto white-label. The QR card a photographer hands out often points here rather than to the big platform.",
+    "links": [],
+    "verified": "2026-12-01"
+  },
+  {
+    "id": "bora-correr",
+    "name": "Bora Correr",
+    "kind": "aggregator",
+    "url": "https://www.boracorrerbrasil.com.br/fotos-de-corrida",
+    "search": ["selfie"],
+    "gallery": "selfie-only",
+    "turnaround": null,
+    "covers": ["foco-radical", "fotto", "fotop"],
+    "windowDays": 30,
+    "notes": "Free selfie search across Foco Radical, Fotto and Fotop, limited to the last 30 days.",
+    "links": [],
+    "verified": "2026-12-01"
+  }
+]
